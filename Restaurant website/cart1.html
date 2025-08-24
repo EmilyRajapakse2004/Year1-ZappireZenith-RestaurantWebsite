@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart | Zephyr’s Zenith</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rochester&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <style>
+        h1 {
+            font-family: 'Rochester', cursive;
+            font-size: 60px;
+            color: #ffffff;
+            text-align: center;
+            text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+            letter-spacing: 2px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+            text-align: center;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 5%;
+			height:150px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+		
+		nav ul li a:hover {
+			text-decoration: underline;
+		}
+
+		nav ul li a.active {
+			text-decoration: underline;
+			font-weight: bold;
+		}
+
+        .search-bar {
+            display: flex;
+            align-items: center;
+            background: white;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .search-bar input {
+            border: none;
+            padding: 5px 10px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .search-bar button {
+            background: #3C403D;
+            color: white;
+            border: none;
+            padding: 6px 10px;
+            cursor: pointer;
+        }
+		
+		.search-icon {
+			width: 24px; 
+			height: auto;
+			margin-right:8px;
+			vertical-align: middle; 
+		}
+
+        .cart-container {
+			max-width: 800px;
+			margin: auto;
+			background: white;
+			padding: 20px;
+			border-radius: 10px;
+			box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+		}
+
+		/* Table styling */
+		.cart-table {
+			width: 100%;
+			border-collapse: collapse;
+			margin-top: 20px;
+		}
+
+		.cart-table th, .cart-table td {
+			border: 1px solid #ddd;
+			padding: 12px;
+			text-align: center;
+		}
+
+		.cart-table th {
+			background-color: #343a40;
+			color: white;
+		}
+
+		.cart-table tr:nth-child(even) {
+			background-color: #f2f2f2;
+		}
+
+		/* Quantity buttons */
+		.quantity-btn {
+			background-color: #28a745;
+			color: white;
+			border: none;
+			padding: 5px 10px;
+			margin: 3px;
+			cursor: pointer;
+			border-radius: 4px;
+		}
+
+		.quantity-btn:hover {
+			background-color: #218838;
+		}
+
+		/* Remove button */
+		.remove-btn {
+			background-color: #dc3545;
+			color: white;
+			border: none;
+			padding: 5px 10px;
+			cursor: pointer;
+			border-radius: 4px;
+		}
+
+
+        .checkout-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #3C403D;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Zephyr’s Zenith</h1>
+        <nav>
+            <ul>
+                <li><a href="Home1.html">Home</a></li>
+                <li><a href="menu1.html">Menu</a></li>
+                <li><a href="order1.html">Order</a></li>
+                <li><a href="about1.html">About</a></li>
+                <li><a href="contact1.html">Contact</a></li>
+            </ul>
+            <form class="search-bar">
+                <input type="text" placeholder="Search..." name="search" aria-label="Search">
+                <button type="submit" aria-label="Search button"><a><img src="search.png" alt="search" class="search-icon"></a></button>
+            </form>
+        </nav>
+    </header>
+	
+	<div class="cart-container">
+        <h2>Your Cart</h2>
+        <table class="cart-table">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Subtotal</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="cart-items"></tbody>
+        </table>
+
+        <h3 id="total-amount">Total: Rs 0.00</h3>
+
+	<button class="checkout-button" onclick="proceedToCheckout()">Proceed to Checkout</button>
+
+	<br><br>
+	</div>
+	
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+    updateCartDisplay();
+});
+
+function updateCartDisplay() {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let cartTable = document.getElementById("cart-items");
+    let totalAmount = 0;
+
+    if (!cartTable) return;
+
+    cartTable.innerHTML = ""; // Clear existing items
+
+    cart.forEach((item, index) => {
+        let row = cartTable.insertRow();
+        row.innerHTML = `
+            <td>${item.name}</td>
+            <td>Rs ${item.price.toFixed(2)}</td>
+            <td>
+                <button onclick="changeQuantity(${index}, -1)">-</button>
+                ${item.quantity}
+                <button onclick="changeQuantity(${index}, 1)">+</button>
+            </td>
+            <td>Rs ${(item.price * item.quantity).toFixed(2)}</td>
+            <td><button onclick="removeFromCart(${index})">Remove</button></td>
+        `;
+        totalAmount += item.price * item.quantity;
+    });
+
+    document.getElementById("total-amount").textContent = `Total: Rs ${totalAmount.toFixed(2)}`;
+}
+
+function changeQuantity(index, change) {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    if (cart[index]) {
+        cart[index].quantity += change;
+        if (cart[index].quantity <= 0) {
+            cart.splice(index, 1); // Remove if quantity is zero
+        }
+        localStorage.setItem("cart", JSON.stringify(cart));
+        updateCartDisplay();
+    }
+}
+
+function removeFromCart(index) {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    cart.splice(index, 1);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    updateCartDisplay();
+}
+
+function proceedToCheckout() {
+    window.location.href = "checkout1.html"; // Redirect to checkout page
+}
+
+
+</script>
+	
+    <footer>
+        <p>Contact: +94 772 552 545 | Address: 123, Main Street, Colombo</p>
+        <p>&copy; Zephyr’s Zenith. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

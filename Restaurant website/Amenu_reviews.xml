@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menuReviews>
+    <!-- Appetizers -->
+    <item>
+        <name>Bruschetta</name>
+        <ingredients>Bread, Tomatoes, Basil, Garlic, Olive Oil</ingredients>
+        <price>1500</price>
+        <description>Grilled bread topped with fresh tomatoes, basil, and garlic.</description>
+        <rating>4.5</rating>
+        <reviews>
+            <review>Delicious and fresh! Loved the crispy bread. - John</review>
+            <review>A perfect starter. The garlic flavor is great. - Sarah</review>
+        </reviews>
+    </item>
+    <item>
+        <name>Buffalo Wings</name>
+        <ingredients>Chicken Wings, Hot Sauce, Butter, Vinegar</ingredients>
+        <price>800</price>
+        <description>Spicy and crispy chicken wings with a side of ranch dip.</description>
+        <rating>4.8</rating>
+        <reviews>
+            <review>Best wings ever! Perfect amount of spice. - Mike</review>
+            <review>Crispy outside, juicy inside. Loved it! - Emily</review>
+        </reviews>
+    </item>
+    <item>
+        <name>Mozzarella Sticks</name>
+        <ingredients>Mozzarella Cheese, Breadcrumbs, Marinara Sauce</ingredients>
+        <price>400</price>
+        <description>Golden-fried mozzarella sticks served with marinara sauce.</description>
+        <rating>4.6</rating>
+        <reviews>
+            <review>So cheesy and crispy! My kids loved it. - Amanda</review>
+            <review>Perfect with the marinara sauce! - Jake</review>
+        </reviews>
+    </item>
+
+    <!-- Main Courses -->
+    <item>
+        <name>BBQ Ribs</name>
+        <ingredients>Pork Ribs, BBQ Sauce, Seasoning</ingredients>
+        <price>1050</price>
+        <description>Slow-cooked pork ribs glazed with smoky BBQ sauce.</description>
+        <rating>4.9</rating>
+        <reviews>
+            <review>Tender and flavorful! Best ribs I’ve had. - Robert</review>
+            <review>The BBQ sauce is perfect! - Melissa</review>
+        </reviews>
+    </item>
+    <item>
+        <name>Cheeseburger</name>
+        <ingredients>Beef Patty, Cheddar Cheese, Lettuce, Tomato, Bun</ingredients>
+        <price>800</price>
+        <description>Juicy grilled beef patty topped with cheddar, lettuce, and tomato.</description>
+        <rating>4.7</rating>
+        <reviews>
+            <review>One of the best burgers I’ve had! - Mark</review>
+            <review>Cheesy and juicy, just the way I like it. - Anna</review>
+        </reviews>
+    </item>
+    <item>
+        <name>Grilled Steak</name>
+        <ingredients>Salmon Fillet, Lemon, Herbs</ingredients>
+        <price>1200</price>
+        <description>Fresh salmon fillet grilled to perfection with herbs and lemon.</description>
+        <rating>4.8</rating>
+        <reviews>
+            <review>Healthy and flavorful! Loved the seasoning. - Olivia</review>
+            <review>Cooked just right, will order again. - David</review>
+        </reviews>
+    </item>
+
+    <!-- Desserts -->
+    <item>
+        <name>Apple Pie</name>
+        <ingredients>Apples, Cinnamon, Pie Crust, Sugar</ingredients>
+        <price>500</price>
+        <description>Classic apple pie with a golden crust and cinnamon-spiced apples.</description>
+        <rating>4.6</rating>
+        <reviews>
+            <review>Warm and comforting, just like home! - Emma</review>
+            <review>The crust is amazing! - Chris</review>
+        </reviews>
+    </item>
+    <item>
+        <name>Chocolate Lava Cake</name>
+        <ingredients>Chocolate, Butter, Eggs, Sugar, Flour</ingredients>
+        <price>650</price>
+        <description>Soft chocolate cake with a gooey molten center.</description>
+        <rating>4.9</rating>
+        <reviews>
+            <review>Heavenly! The molten center was perfect. - Lisa</review>
+            <review>Rich and delicious, a must-try. - Daniel</review>
+        </reviews>
+    </item>
+    <item>
+    <name>New York Cheesecake</name>
+    <ingredients>Cream Cheese, Sugar, Eggs, Graham Cracker Crust, Vanilla</ingredients>
+    <price>600</price>
+    <description>Classic creamy cheesecake with a buttery graham cracker crust.</description>
+    <rating>4.7</rating>
+    <reviews>
+        <review>Absolutely delicious! The texture was so smooth. - Emily</review>
+        <review>Perfect balance of sweetness and creaminess. Loved it! - Jason</review>
+    </reviews>
+</item>
+</menuReviews>

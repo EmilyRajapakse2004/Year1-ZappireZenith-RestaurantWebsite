@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu>
+    <item>
+        <name>Thai Spring Rolls</name>
+        <ingredients>Rice paper, cabbage, carrots, glass noodles, herbs, sweet chili sauce</ingredients>
+        <description>Deep-fried rolls filled with vegetables and served with sweet chili sauce.</description>
+        <price>800</price>
+        <rating>4.5</rating>
+        <reviews>
+            <review>Delicious and crispy! Highly recommend!</review>
+            <review>A little too oily, but tasty overall.</review>
+        </reviews>
+    </item>
+
+    <item>
+        <name>Tom Yum Soup</name>
+        <ingredients>Shrimp, lemongrass, lime leaves, chilies, mushrooms, fish sauce</ingredients>
+        <description>A hot and sour shrimp soup with lemongrass and lime.</description>
+        <price>900</price>
+        <rating>4.7</rating>
+        <reviews>
+            <review>Spicy and aromatic, perfect for a cold day.</review>
+            <review>Could use more shrimp, but the flavor was great.</review>
+        </reviews>
+    </item>
+
+    <item>
+        <name>Satay Chicken</name>
+        <ingredients>Chicken, peanut butter, coconut milk, spices, skewers</ingredients>
+        <description>Grilled chicken skewers served with peanut sauce.</description>
+        <price>1200</price>
+        <rating>4.6</rating>
+        <reviews>
+            <review>Great presentation and the peanut sauce is so good!</review>
+            <review>Very tender chicken, could use a bit more flavor in the sauce.</review>
+        </reviews>
+    </item>
+
+    <item>
+        <name>Pad Thai</name>
+        <ingredients>Rice noodles, shrimp, eggs, peanuts, bean sprouts, lime</ingredients>
+        <description>Stir-fried rice noodles with shrimp, eggs, and peanuts.</description>
+        <price>1500</price>
+        <rating>4.8</rating>
+        <reviews>
+            <review>Amazing flavor and the shrimp were perfectly cooked!</review>
+            <review>Love the crunch from the peanuts, a solid Pad Thai!</review>
+        </reviews>
+    </item>
+
+    <item>
+        <name>Green Curry</name>
+        <ingredients>Coconut milk, chicken, Thai basil, green curry paste, vegetables</ingredients>
+        <description>Spicy green curry with coconut milk, chicken, and Thai basil.</description>
+        <price>1800</price>
+        <rating>4.9</rating>
+        <reviews>
+            <review>Incredibly creamy and spicy, just what I wanted!</review>
+            <review>The best curry I’ve had! Love the richness of the coconut milk.</review>
+        </reviews>
+    </item>
+
+    <item>
+        <name>Massaman Curry</name>
+        <ingredients>Beef, coconut milk, potatoes, peanuts, onions, Massaman curry paste</ingredients>
+        <description>Slow-cooked beef curry with coconut milk and peanuts.</description>
+        <price>1700</price>
+        <rating>4.7</rating>
+        <reviews>
+            <review>Rich, flavorful, and the beef is so tender!</review>
+            <review>Great curry, but a bit too mild for my taste.</review>
+        </reviews>
+    </item>
+
+    <item>
+        <name>Mango Sticky Rice</name>
+        <ingredients>Mango, sticky rice, coconut milk, sesame seeds</ingredients>
+        <description>Sweet coconut sticky rice served with fresh mango.</description>
+        <price>600</price>
+        <rating>4.8</rating>
+        <reviews>
+            <review>Absolutely delicious! The mango is so fresh and the rice is perfectly sweet.</review>
+            <review>The rice was a little too sticky for my liking, but the flavor was great.</review>
+        </reviews>
+    </item>
+
+    <item>
+        <name>Coconut Ice Cream</name>
+        <ingredients>Coconut milk, sugar, peanuts, corn flakes</ingredients>
+        <description>Refreshing coconut ice cream with peanuts.</description>
+        <price>650</price>
+        <rating>4.6</rating>
+        <reviews>
+            <review>So refreshing and creamy! The peanuts add a nice crunch.</review>
+            <review>A little too sweet, but still very enjoyable.</review>
+        </reviews>
+    </item>
+
+    <item>
+        <name>Banana Fritters</name>
+        <ingredients>Bananas, flour, sugar, oil, honey</ingredients>
+        <description>Crispy fried bananas served with honey.</description>
+        <price>750</price>
+        <rating>4.5</rating>
+        <reviews>
+            <review>Sweet and crispy, loved the honey drizzle!</review>
+            <review>Could use a bit more crunch, but still very tasty.</review>
+        </reviews>
+    </item>
+</menu>

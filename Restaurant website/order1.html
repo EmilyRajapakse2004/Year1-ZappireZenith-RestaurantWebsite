@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order | Zephyr’s Zenith</title>
+	<link href="https://fonts.googleapis.com/css2?family=Rochester&display=swap" rel="stylesheet">
+	<link rel="icon" type="image/png" href="favicon.png">
+	<style>
+        h1 {
+            font-family: 'Rochester', cursive;
+            font-size: 60px;
+            color: #ffffff;
+            text-align: center;
+            text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+            letter-spacing: 2px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+            text-align: center;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 5%;
+			height:150px;
+        }
+
+		nav {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+		
+		nav ul li a:hover {
+			text-decoration: underline;
+		}
+
+		nav ul li a.active {
+			text-decoration: underline;
+			font-weight: bold;
+		}
+	
+	    .search-bar {
+            display: flex;
+            align-items: center;
+            background: white;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .search-bar input {
+            border: none;
+            padding: 5px 10px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .search-bar button {
+            background: #3C403D;
+            color: white;
+            border: none;
+            padding: 6px 10px;
+            cursor: pointer;
+        }
+		
+		.search-icon {
+			width: 24px; 
+			height: auto;
+			margin-right:8px;
+			vertical-align: middle; 
+		}
+
+        .cart {
+            margin-left: 20px;
+        }
+
+        .cart a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+			list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+			display: inline;
+        }
+
+        .cart a:hover {
+            color: #ffffff;
+        }
+		
+		.cart-icon {
+			width: 24px; 
+			height: auto;
+			margin-right: 8px;
+			vertical-align: middle; 
+		}
+	
+		.order {
+		padding: 20px;
+		}
+		
+		.checkout-container {
+            max-width: 600px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: left;
+        }
+
+        .checkout-container h2 {
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+			
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .form-group input, 
+        .form-group select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+		.food-list {
+			list-style-type: none;
+			padding: 0;
+		}
+
+		.food-list li {
+			display: flex;
+			align-items: center;
+			gap: 10px; 
+			margin-bottom: 5px; 
+		}
+		
+		button {
+		background-color: #3C403D;
+		color: white;
+		padding: 10px 20px;
+		border: none;
+		cursor: pointer;
+		font-size: 16px;
+		}
+
+		button:hover {
+			background-color: #000000;
+		}
+		
+		footer {
+		background: #333;
+		color: white;
+		padding: 10px;
+		text-align: center;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		}
+	</style>
+</head>
+<body>
+    <header>
+        <h1>Zephyr’s Zenith</h1>
+        <nav>
+            <ul>
+                <li><a href="Home1.html">Home</a></li>
+                <li><a href="menu1.html">Menu</a></li>
+                <li><a href="order1.html">Order</a></li>
+                <li><a href="about1.html">About</a></li>
+                <li><a href="contact1.html">Contact</a></li>
+            </ul>
+			
+			<form class="search-bar">
+                <input type="text" placeholder="Search..." name="search" aria-label="Search">
+                <button type="submit" aria-label="Search button"><a><img src="search.png" alt="search" class="search-icon"></a></button>
+            </form>
+            <div class="cart">
+                <a href="cart1.html">
+                <img src="cart.png" alt="cart" class="cart-icon"></a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="checkout-container">
+        <h2>Place Your Order</h2>
+        <form>
+			<div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="address">Delivery Address:</label>
+                <input type="text" id="address" name="address" required>
+            </div>
+
+            <div class="form-group">
+                <label for="city">City:</label>
+                <input type="text" id="city" name="city" required>
+            </div>
+			
+           <h3>Select Items:</h3>
+
+			<!-- Appetizers -->
+			<h4>Appetizers</h4>
+			<ul class="food-list">
+				<li><input type="checkbox" id="appetizer1"> <label for="appetizer1">Bruschetta</label></li>
+				<li><input type="checkbox" id="appetizer2"> <label for="appetizer2">Buffalo Wings</label></li>
+				<li><input type="checkbox" id="appetizer3"> <label for="appetizer3">Mozzarella Sticks</label></li>
+				<li><input type="checkbox" id="appetizer4"> <label for="appetizer4">Spring Rolls</label></li>
+				<li><input type="checkbox" id="appetizer5"> <label for="appetizer5">Dumplings</label></li>
+				<li><input type="checkbox" id="appetizer6"> <label for="appetizer6">Crab Rangoon</label></li>
+				<li><input type="checkbox" id="appetizer7"> <label for="appetizer7">French Onion Soup</label></li>
+				<li><input type="checkbox" id="appetizer8"> <label for="appetizer8">Escargots</label></li>
+				<li><input type="checkbox" id="appetizer9"> <label for="appetizer9">Cheese Platter</label></li>
+				<li><input type="checkbox" id="appetizer10"> <label for="appetizer10">Thai Spring Rolls</label></li>
+				<li><input type="checkbox" id="appetizer11"> <label for="appetizer11">Tom Yum Soup</label></li>
+				<li><input type="checkbox" id="appetizer12"> <label for="appetizer12">Satay Chicken</label></li>
+			</ul>
+
+			<!-- Mains -->
+			<h4>Main Dishes</h4>
+			<ul class="food-list">
+				<li><input type="checkbox" id="main1"> <label for="main1">Cheeseburger</label></li>
+				<li><input type="checkbox" id="main2"> <label for="main2">Grilled Steak</label></li>
+				<li><input type="checkbox" id="main3"> <label for="main3">BBQ Ribs</label></li>
+				<li><input type="checkbox" id="main4"> <label for="main4">Kung Pao Chicken</label></li>
+				<li><input type="checkbox" id="main5"> <label for="main5">Sweet & Sour Pork</label></li>
+				<li><input type="checkbox" id="main6"> <label for="main6">Beef Chow Mein</label></li>
+				<li><input type="checkbox" id="main7"> <label for="main7">Coq au Vin</label></li>
+				<li><input type="checkbox" id="main8"> <label for="main8">Bouillabaisse</label></li>
+				<li><input type="checkbox" id="main9"> <label for="main9">Steak Frites</label></li>
+				<li><input type="checkbox" id="main10"> <label for="main10"><Pad Thai/label></li>
+				<li><input type="checkbox" id="main11"> <label for="main11">Green Curry</label></li>
+				<li><input type="checkbox" id="main12"> <label for="main12">Massaman Curry</label></li>
+			</ul>
+
+			<!-- Desserts -->
+			<h4>Desserts</h4>
+			<ul class="food-list">
+				<li><input type="checkbox" id="dessert1"> <label for="dessert1">Chocolate Lava Cake</label></li>
+				<li><input type="checkbox" id="dessert2"> <label for="dessert2">New York Cheesecake</label></li>
+				<li><input type="checkbox" id="dessert3"> <label for="dessert3">Apple Pie</label></li>
+				<li><input type="checkbox" id="dessert4"> <label for="dessert4">Mango Pudding</label></li>
+				<li><input type="checkbox" id="dessert5"> <label for="dessert5">Sesame Balls</label></li>
+				<li><input type="checkbox" id="dessert6"> <label for="dessert6">Fried Ice Cream</label></li>
+				<li><input type="checkbox" id="dessert7"> <label for="dessert7">Creme Brulee</label></li>
+				<li><input type="checkbox" id="dessert8"> <label for="dessert8">Tarte Tatin</label></li>
+				<li><input type="checkbox" id="dessert9"> <label for="dessert9">Macarons</label></li>
+				<li><input type="checkbox" id="dessert10"> <label for="dessert10">Mango Sticky Rice</label></li>
+				<li><input type="checkbox" id="dessert11"> <label for="dessert11">Coconut Ice Cream</label></li>
+				<li><input type="checkbox" id="dessert12"> <label for="dessert12">Banana Fritters</label></li>
+			</ul>
+
+
+            <h3>Payment Method:</h3>
+			
+            <input type="radio" id="credit" name="payment" required>
+            <label for="credit">Credit Card</label><br><br>
+
+            <input type="radio" id="paypal" name="payment">
+            <label for="paypal">PayPal</label><br><br>
+
+            <input type="radio" id="cash" name="payment">
+            <label for="cash">Cash on Delivery</label><br><br>
+			
+			<div class="form-group">
+			<input type="checkbox" id="terms" required>
+			<label for="terms">I accept the <a href="TermsAndConditions.html" target="_blank">terms and conditions</a></label>
+		    </div>
+
+            <button type="submit">Submit Order</button><br>
+        </form>
+    </section>
+
+    <footer>
+        <p>Contact: +94 772 552 545 | Address: 123 ,Main Street, Colombo</p>
+        <p>&copy; Zephyr’s Zenith. All rights reserved.</p>
+    </footer>
+	
+	<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        let links = document.querySelectorAll("nav ul li a");
+        let currentUrl = window.location.href;
+        
+        links.forEach(link => {
+            if (link.href === currentUrl) {
+                link.classList.add("active");
+            }
+        });
+    });
+    </script>
+</body>
+</html>

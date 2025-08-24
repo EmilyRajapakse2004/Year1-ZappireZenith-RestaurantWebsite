@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>American Menu | Zephyr’s Zenith</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rochester&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <style>
+        /* Your existing styles remain unchanged */
+
+        .sidebar {
+            width: 250px;
+            background: #333;
+            color: white;
+            padding: 20px;
+            position: fixed;
+            top: 150px;
+            left: 0;
+            height: 100%;
+        }
+
+        .sidebar h3 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .sidebar ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .sidebar ul li {
+            padding: 10px;
+            cursor: pointer;
+            border-bottom: 1px solid #555;
+            text-align: center;
+        }
+
+        .sidebar ul li:hover {
+            background: #555;
+        }
+
+        .content {
+            margin-left: 270px; 
+            padding: 20px;
+        }
+		
+		h1 {
+            font-family: 'Rochester', cursive;
+            font-size: 60px;
+            color: #ffffff;
+            text-align: center;
+            text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+            letter-spacing: 2px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+            text-align: center;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 5%;
+			height:150px;
+        }
+
+		nav {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+		
+		nav ul li a:hover {
+			text-decoration: underline;
+		}
+
+		nav ul li a.active {
+			text-decoration: underline;
+			font-weight: bold;
+		}
+	
+	    .search-bar {
+            display: flex;
+            align-items: center;
+            background: white;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .search-bar input {
+            border: none;
+            padding: 5px 10px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .search-bar button {
+            background: #3C403D;
+            color: white;
+            border: none;
+            padding: 6px 10px;
+            cursor: pointer;
+        }
+		
+		.search-icon {
+			width: 24px; 
+			height: auto;
+			margin-right:8px;
+			vertical-align: middle; 
+		}
+
+        .cart {
+            margin-left: 20px;
+        }
+
+        .cart a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+			list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+			display: inline;
+        }
+
+        .cart a:hover {
+            color: #ffffff;
+        }
+		
+		.cart-icon {
+			width: 24px; 
+			height: auto;
+			margin-right: 8px;
+			vertical-align: middle; 
+		}
+		
+		.menu-content h2 {
+			font-size: 28px;
+			margin-top: 20px;
+			color: #3C403D;
+		}
+		
+		.menu-section {
+		margin: 40px;
+		}
+
+		.menu-section h2 {
+			font-size: 28px;
+			margin-bottom: 20px;
+		}
+
+		.menu-grid {
+			display: flex;
+			justify-content: center;
+			flex-wrap: wrap;
+			gap: 20px;
+		}
+
+		.menu-card {
+			background: white;
+			border-radius: 8px;
+			padding: 15px;
+			box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+			width: 250px;
+			text-align: center;
+			position: relative;
+		}
+
+		.menu-card img {
+			width: 100%;
+			height: 150px;
+			object-fit: cover;
+			border-radius: 8px;
+		}
+
+		h3 {
+			margin: 10px 0;
+			font-size: 18px;
+		}
+
+		p {
+			font-size: 14px;
+			color: #555;
+		}
+
+		.add-btn {
+			background-color: #3C403D;;
+			color: white;
+			border: none;
+			padding: 8px 12px;
+			margin-top: 10px;
+			cursor: pointer;
+			border-radius: 4px;
+			width: 80%;
+			font-size: 14px;
+		}
+
+		.price {
+			display: block;
+			margin-top: 10px;
+			font-weight: bold;
+			color: #007600;
+			font-size: 16px;
+		}
+
+		.tag {
+			position: absolute;
+			top: 10px;
+			left: 10px;
+			background: red;
+			color: white;
+			padding: 5px;
+			font-size: 12px;
+			border-radius: 4px;
+		}
+
+		.tag.popular {
+			background: #ff9800;
+		}
+
+		.tag.new {
+			background: #4CAF50;
+		}
+		
+		footer {
+			background: #333;
+			color: white;
+			padding: 10px;
+			text-align: center;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+		}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Zephyr’s Zenith</h1>
+        <nav>
+            <ul>
+                <li><a href="Home1.html">Home</a></li>
+                <li><a href="menu1.html">Menu</a></li>
+                <li><a href="order1.html">Order</a></li>
+                <li><a href="about1.html">About</a></li>
+                <li><a href="contact1.html">Contact</a></li>
+            </ul>
+            <form class="search-bar">
+                <input type="text" placeholder="Search..." name="search" aria-label="Search">
+                <button type="submit" aria-label="Search button"><img src="search.png" alt="search" class="search-icon"></button>
+            </form>
+            <div class="cart">
+                <a href="cart1.html">
+                <img src="cart.png" alt="cart" class="cart-icon"></a>
+            </div>
+        </nav>
+    </header>
+
+    <aside class="sidebar">
+        <h3>Filter by Category</h3>
+        <ul>
+            <li onclick="filterMenu('all')">All</li>
+            <li onclick="filterMenu('appetizers')">Appetizers</li>
+            <li onclick="filterMenu('mains')">Mains</li>
+            <li onclick="filterMenu('desserts')">Desserts</li>
+        </ul>
+    </aside>
+
+    <div class="content">
+        <section class="menu-section" data-category="appetizers">
+            <h2>Appetizers</h2>
+            <div class="menu-grid">
+                <div class="menu-card" data-name="Bruschetta" data-price="1500">
+                    <img src="Aappetizer1.jpeg" alt="Bruschetta">
+                    <div class="tag new">New</div>
+					<h3>Bruschetta</h3>
+                    <button class="add-btn" onclick="addToCart('Bruschetta', 1500)">Add</button>
+                    <span class="price">Rs. 1500.00</span>
+                </div>
+				
+                <div class="menu-card" data-name="Buffalo Wings" data-price="800">
+                    <img src="Aappetizer2.jpeg" alt="Buffalo Wings">
+                    <h3>Buffalo Wings</h3>
+                    <button class="add-btn" onclick="addToCart('Buffalo Wings', 800)">Add</button>
+                    <span class="price">Rs. 800.00</span>
+                </div>
+				
+				<div class="menu-card" data-name="Mozzarella Sticks" data-price="1500">
+					<img src="Aappetizer3.jpeg" alt="Mozzarella Sticks">
+					<div class="tag popular">Popular</div>
+					<h3>Mozzarella Sticks</h3>
+					<button class="add-btn" onclick="addToCart('Mozzarella Sticks', 400)">Add</button>
+					<span class="price">Rs. 400.00</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-section" data-category="mains">
+            <h2>Mains</h2>
+            <div class="menu-grid">
+                <div class="menu-card" data-name="Cheeseburger" data-price="800">
+                    <img src="Amains1.avif" alt="Cheeseburger">
+                    <h3>Cheeseburger</h3>
+                    <button class="add-btn" onclick="addToCart('Cheeseburger', 800)">Add</button>
+                    <span class="price">Rs. 800.00</span>
+                </div>
+				
+				<div class="menu-card" data-name="Grilled Steak" data-price="1200">
+					<img src="Amains2.jpeg" alt="Grilled Steak">
+					<div class="tag new">New</div>
+					<h3>Grilled Steak</h3>
+					<button class="add-btn" onclick="addToCart('Grilled Steak', 1200)">Add</button>
+					<span class="price">Rs. 1,200.00</span>
+                </div>
+
+				<div class="menu-card"data-name="BBQ Ribs" data-price="1050">
+					<img src="Amains3.jpeg" alt="BBQ Ribs">
+					<h3>BBQ Ribs</h3>
+					<button class="add-btn" onclick="addToCart('BBQ Ribs', 1050)">Add</button>
+					<span class="price">Rs. 1050.00</span>
+				</div>
+            </div>
+        </section>
+
+        <section class="menu-section" data-category="desserts">
+            <h2>Desserts</h2>
+            <div class="menu-grid">
+                <div class="menu-card" data-name="Chocolate Lava Cake" data-price="650">
+                    <img src="Adessert1.jpg" alt="Chocolate Lava Cake">
+                    <h3>Chocolate Lava Cake</h3>
+                    <button class="add-btn" onclick="addToCart('Chocolate Lava Cake', 650)">Add</button>
+                    <span class="price">Rs. 650.00</span>
+                </div>
+				
+				<div class="menu-card" data-name="New York Cheesecake" data-price="600">
+					<img src="Adessert2.jpeg" alt="New York Cheesecake">
+					<h3>New York Cheesecake</h3>
+					<button class="add-btn" onclick="addToCart('New York Cheesecake', 600)">Add</button>
+					<span class="price">Rs. 600.00</span>
+                </div>
+
+                <div class="menu-card"data-name="Apple Pie" data-price="500">
+					<img src="Adessert3.jpg" alt="Apple Pie">
+					<div class="tag new">New</div>
+					<h3>Apple Pie</h3>
+					<button class="add-btn" onclick="addToCart('Apple Pie', 500)">Add</button>
+					<span class="price">Rs. 500.00</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>Contact: +94 772 552 545 | Address: 123, Main Street, Colombo</p>
+        <p>&copy; Zephyr’s Zenith. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function filterMenu(category) {
+            let sections = document.querySelectorAll('.menu-section');
+            sections.forEach(section => {
+                if (category === 'all' || section.getAttribute('data-category') === category) {
+                    section.style.display = 'block';
+                } else {
+                    section.style.display = 'none';
+                }
+            });
+        }
+
+        function addToCart(itemName, price) {
+            let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+            let existingItem = cart.find(item => item.name === itemName);
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({ name: itemName, price: parseFloat(price), quantity: 1 });
+            }
+
+            localStorage.setItem("cart", JSON.stringify(cart));
+            alert(itemName + " added to cart!");
+        }
+
+       
+            function searchMenu() {
+                let searchTerm = document.querySelector(".search-bar input").value.toLowerCase();  
+                let menuCards = document.querySelectorAll(".menu-card"); 
+
+                menuCards.forEach(card => {
+                    let itemName = card.getAttribute("data-name").toLowerCase(); 
+                    if (itemName.includes(searchTerm)) { 
+                        card.style.display = "block"; 
+                    } else {
+                        card.style.display = "none"; 
+                    }
+                });
+            }
+
+
+        document.querySelector(".search-bar input").addEventListener("input", searchMenu);
+
+
+        document.addEventListener("DOMContentLoaded", function () {
+    fetch("Amenu_reviews.xml")
+        .then(response => response.text())
+        .then(xmlString => {
+            let parser = new DOMParser();
+            let xmlDoc = parser.parseFromString(xmlString, "text/xml");
+
+            let items = xmlDoc.getElementsByTagName("item");
+
+            for (let item of items) {
+                let itemName = item.getElementsByTagName("name")[0].textContent;
+                let ingredients = item.getElementsByTagName("ingredients")[0].textContent;
+                let description = item.getElementsByTagName("description")[0].textContent;
+                let price = item.getElementsByTagName("price")[0].textContent;
+                let rating = item.getElementsByTagName("rating")[0].textContent; // Get rating
+
+                let reviews = item.getElementsByTagName("reviews")[0].getElementsByTagName("review");
+                let reviewsHTML = "<strong>Reviews:</strong><br>";
+                
+                for (let review of reviews) {
+                    reviewsHTML += `- ${review.textContent} <br>`;
+                }
+
+                let menuCards = document.querySelectorAll(".menu-card");
+                menuCards.forEach(card => {
+                    if (card.getAttribute("data-name") === itemName) {
+                        let details = document.createElement("div");
+                        details.innerHTML = `
+                            <p><strong>Ingredients:</strong> ${ingredients}</p>
+                            <p><strong>Description:</strong> ${description}</p>
+                            <p><strong>Price:</strong> Rs. ${price}</p>
+                            <p><strong>Rating:</strong> ⭐ ${rating}/5</p> <!-- Added rating -->
+                            <p>${reviewsHTML}</p>
+                        `;
+                        details.style.fontSize = "12px";
+                        details.style.color = "#555";
+                        card.appendChild(details);
+                    }
+                });
+            }
+        })
+        .catch(error => console.log("Error loading XML:", error));
+});
+
+
+
+</script>
+</body>
+</html>

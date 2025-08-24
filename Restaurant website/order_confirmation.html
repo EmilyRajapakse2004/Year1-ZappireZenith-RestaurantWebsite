@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation | Zephyr’s Zenith</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rochester&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            text-align: center;
+        }
+ h1 {
+            font-family: 'Rochester', cursive;
+            font-size: 60px;
+            color: #ffffff;
+            text-align: center;
+            text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+            letter-spacing: 2px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+            text-align: center;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 5%;
+			height:150px;
+        }
+
+		nav {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+		
+		nav ul li a:hover {
+			text-decoration: underline;
+		}
+
+		nav ul li a.active {
+			text-decoration: underline;
+			font-weight: bold;
+		}
+	
+	    .search-bar {
+            display: flex;
+            align-items: center;
+            background: white;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .search-bar input {
+            border: none;
+            padding: 5px 10px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .search-bar button {
+            background: #3C403D;
+            color: white;
+            border: none;
+            padding: 6px 10px;
+            cursor: pointer;
+        }
+		
+		.search-icon {
+			width: 24px; 
+			height: auto;
+			margin-right:8px;
+			vertical-align: middle; 
+		}
+
+        .cart {
+            margin-left: 20px;
+        }
+
+        .cart a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+			list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+			display: inline;
+        }
+
+        .cart a:hover {
+            color: #ffffff;
+        }
+		
+		.cart-icon {
+			width: 24px; 
+			height: auto;
+			margin-right: 8px;
+			vertical-align: middle; 
+		}
+
+        h1 {
+            font-family: 'Rochester', cursive;
+            font-size: 75px;
+            color: #ffffff;
+            text-align: center;
+            text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+            letter-spacing: 2px;
+        }
+
+        .confirmation-message {
+            max-width: 800px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .confirmation-message h2 {
+            color: #333;
+        }
+
+        .confirmation-details {
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        .confirmation-details h3 {
+            color: #444;
+        }
+
+        .confirmation-details p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .order-summary {
+            margin-top: 30px;
+            text-align: left;
+        }
+
+        .order-summary table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        .order-summary table th, .order-summary table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .order-summary table th {
+            background-color: #343a40;
+            color: white;
+        }
+
+        .order-summary table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        .order-summary .total {
+            font-weight: bold;
+            font-size: 18px;
+            padding: 12px;
+            text-align: right;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+</head>
+<body>
+    <header>
+        <h1>Zephyr’s Zenith</h1>
+        <nav>
+            <ul>
+                <li><a href="Home1.html">Home</a></li>
+                <li><a href="menu1.html">Menu</a></li>
+                <li><a href="order1.html">Order</a></li>
+                <li><a href="about1.html">About</a></li>
+                <li><a href="contact1.html" >Contact</a></li>
+            </ul>
+			
+			<form class="search-bar">
+                <input type="text" placeholder="Search..." name="search" aria-label="Search">
+                <button type="submit" aria-label="Search button"><a><img src="search.png" alt="search" class="search-icon"></a></button>
+            </form>
+            <div class="cart">
+                <a href="cart1.html">
+                <img src="cart.png" alt="cart" class="cart-icon"></a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="confirmation-message">
+        <h2>Order Confirmed!</h2>
+        <p>Thank you for your order! Your order has been successfully placed.</p>
+
+        <div class="confirmation-details">
+            <h3>Customer Information</h3>
+            <p><strong>Name:</strong> <span id="confirm-name"></span></p>
+            <p><strong>Email:</strong> <span id="confirm-email"></span></p>
+            <p><strong>Phone:</strong> <span id="confirm-phone"></span></p>
+            <p><strong>Address:</strong> <span id="confirm-address"></span></p>
+            <p><strong>Payment Method:</strong> <span id="confirm-payment"></span></p>
+        </div>
+        
+        <div class="order-summary">
+            <h3>Order Summary</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody id="order-summary-body"></tbody>
+            </table>
+            <p><strong>Total:</strong> <span id="order-total">Rs 0.00</span></p>
+        </div>        
+
+        <p>We will process your order shortly and send you a confirmation email with the delivery details.</p>
+    </section>
+
+    <footer>
+        <p>Contact: +94 772 552 545 | Address: 123, Main Street, Colombo</p>
+        <p>&copy; Zephyr’s Zenith. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const orderData = JSON.parse(localStorage.getItem("orderData"));
+        
+            if (!orderData) {
+                document.querySelector(".confirmation-message").innerHTML = "<h2>Order not found.</h2>";
+                return;
+            }
+        
+            
+            const detailsDiv = document.querySelector(".confirmation-details");
+            detailsDiv.innerHTML = `
+                <h3>Customer Details</h3>
+                <p><strong>Name:</strong> ${orderData.name}</p>
+                <p><strong>Email:</strong> ${orderData.email}</p>
+                <p><strong>Phone:</strong> ${orderData.phone}</p>
+                <p><strong>Address:</strong> ${orderData.address}, ${orderData.city}</p>
+                <p><strong>Payment Method:</strong> ${orderData.payment}</p>
+            `;
+        
+            
+            const summaryDiv = document.querySelector(".order-summary");
+            let tableHTML = `
+                <h3>Order Summary</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+            `;
+        
+            let total = 0;
+            orderData.cart.forEach(item => {
+                let subtotal = item.price * item.quantity;
+                total += subtotal;
+                tableHTML += `
+                    <tr>
+                        <td>${item.name}</td>
+                        <td>Rs ${item.price.toFixed(2)}</td>
+                        <td>${item.quantity}</td>
+                        <td>Rs ${subtotal.toFixed(2)}</td>
+                    </tr>
+                `;
+            });
+        
+            tableHTML += `
+                    </tbody>
+                </table>
+                <h4>Total: Rs ${total.toFixed(2)}</h4>
+            `;
+        
+            summaryDiv.innerHTML = tableHTML;
+        
+            
+            localStorage.removeItem("cart");
+            localStorage.removeItem("orderData");
+        });
+        </script>
+        
+</body>
+</html>

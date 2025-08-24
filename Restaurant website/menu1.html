@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Zephyr’s Zenith</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rochester&display=swap" rel="stylesheet">
+	<link rel="icon" type="image/png" href="favicon.png">
+	<style>
+		h1 {
+            font-family: 'Rochester', cursive;
+            font-size: 60px;
+            color: #ffffff;
+            text-align: center;
+            text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+            letter-spacing: 2px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+            text-align: center;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 5%;
+			height:150px;
+        }
+
+		nav {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+		
+		nav ul li a:hover {
+			text-decoration: underline;
+		}
+
+		nav ul li a.active {
+			text-decoration: underline;
+			font-weight: bold;
+		}
+		
+        .search-bar {
+            display: flex;
+            align-items: center;
+            background: white;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .search-bar input {
+            border: none;
+            padding: 5px 10px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .search-bar button {
+            background: #3C403D;
+            color: white;
+            border: none;
+            padding: 6px 10px;
+            cursor: pointer;
+        }
+		
+		.search-icon {
+			width: 24px; 
+			height: auto;
+			margin-right:8px;
+			vertical-align: middle; 
+		}
+
+        .cart {
+            margin-left: 20px;
+        }
+
+        .cart a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+			list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+			display: inline;
+        }
+		
+		.cart-icon {
+			width: 24px; 
+			height: auto;
+			margin-right: 8px;
+			vertical-align: middle; 
+		}
+
+        .cart a:hover {
+            color: #ffffff;
+        }
+		
+		.description {
+            background: #333;
+            height: 250px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+		
+		.btn {
+		display: inline-block;
+		padding: 10px 20px;
+		background: #3C403D;
+		color: white;
+		text-decoration: none;
+		border-radius: 5px;
+		}
+		
+		.dish {
+		display: inline-block;
+		margin: 20px;
+		transition: transform 0.3s ease-in-out;
+		}
+
+		.dish:hover {
+			transform: scale(1.1);
+		}
+
+		.dish img {
+			width: 275px;
+			height: 225px;
+		}
+		
+		button {
+		background-color: #3C403D;
+		color: white;
+		padding: 10px 20px;
+		border: none;
+		cursor: pointer;
+		font-size: 16px;
+		}
+
+		button:hover {
+			background-color: #000000;
+		}
+		
+		.menu {
+			padding: 40px 20px;
+		}
+
+		.menu h2 {
+			font-size: 28px;
+			margin-bottom: 20px;
+		}
+
+		.menu-options {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			gap: 15px;
+			margin-bottom: 20px;
+		}
+		
+		.btn {
+		display: inline-block;
+		padding: 12px 20px;
+		background: #3C403D;
+		color: white;
+		text-decoration: none;
+		font-size: 16px;
+		border-radius: 5px;
+		border: none;
+		cursor: pointer;
+		transition: background 0.3s, transform 0.2s;
+		}
+
+		.btn:hover {
+			background: #000000;
+			transform: scale(1.05);
+		}
+
+		.cuisines{
+			background:#333;
+			height: 750px;
+		}
+
+		.image-slider {
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			margin: 50px 0;
+		}
+
+		.slider {
+			width: 100%;
+			max-width: 500px;
+			border-radius: 0px;
+			position: relative;
+		}
+
+		.slides {
+			width: 100vw;
+			height:300px;
+			margin: 0 15px;
+			display: flex;
+			flex-shrink: 0;
+			animation: slide 15s infinite alternate ease-in-out;
+		}
+
+		.slides img {
+			width: 25%; 
+			margin: 0 15px; 
+			flex-shrink: 0;
+		}
+
+		@keyframes slide {
+			0% { transform: translateX(0); }
+			25% { transform: translateX(-25%); }
+			50% { transform: translateX(-50%); }
+			75% { transform: translateX(-75%); }
+			100% { transform: translateX(0); }
+		}
+		
+		footer {
+		background: #333;
+		color: white;
+		padding: 10px;
+		text-align: center;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		}
+	
+	</style>
+</head>
+<body>
+    <header>
+        <h1>Zephyr’s Zenith</h1>
+        <nav>
+            <ul>
+                <li><a href="Home1.html">Home</a></li>
+                <li><a href="menu1.html">Menu</a></li>
+                <li><a href="order1.html">Order</a></li>
+                <li><a href="about1.html">About</a></li>
+                <li><a href="contact1.html">Contact</a></li>
+            </ul>
+            <form class="search-bar">
+                <input type="text" placeholder="Search..." name="search" aria-label="Search">
+                <button type="submit" aria-label="Search button"><a><img src="search.png" alt="search" class="search-icon"></a></button>
+            </form>
+            <div class="cart">
+                <a href="cart1.html">
+                <img src="cart.png" alt="cart" class="cart-icon"></a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="menu">
+        <h2>Select a Cuisine</h2>
+			<nav>
+			<ul>
+				<div class="dish">
+                    <img src="dish1.jpeg" alt="Dish 1"><br><br>
+                    <li><a href="AmericanMenu.html" class="btn">American Dining Menu</a></li>
+                </div>
+                <div class="dish">
+                    <img src="dish2.jpeg" alt="Dish 2"><br><br>
+                    <li><a href="ChineseMenu.html" class="btn">Chinese Dining Menu</a></li>
+                </div>
+				<div class="dish">
+                    <img src="dish3.jpeg" alt="Dish 3"><br><br>
+                    <li><a href="FrenchMenu.html" class="btn">French Dining Menu</a></li>
+                </div>
+				<div class="dish">
+                    <img src="dish4.jpeg" alt="Dish 4"><br><br>
+                    <li><a href="ThaiMenu.html" class="btn">Thai Dining Menu</a></li>
+                </div>
+			</ul>		
+        </nav>
+	</section>
+	<section class="description">
+        <div>
+            <h4>"We bring you the finest dishes crafted with fresh ingredients and a touch of love."</h4>
+            <p>Our menu is carefully curated to offer a diverse range of appetizers, mains, and desserts, each crafted with high-quality ingredients to ensure an unforgettable dining experience. Browse through our beautifully designed menu sections, add your favorite dishes to the cart, and indulge in a feast that satisfies your taste buds.</p>
+        </div>  
+    </section>
+	<br><br>
+	<section class="image-slider">
+    <div class="slider">
+        <div class="slides">
+            <img src="image1.jpeg" alt="image 1">
+            <img src="image2.jpeg" alt="image 2">
+            <img src="image3.jpeg" alt="image 3">
+            <img src="image4.jpeg" alt="image 4">
+			<img src="image5.jpeg" alt="image 5">
+            <img src="image6.jpeg" alt="image 6">
+        </div>
+    </div>
+    </section>
+
+	<br><br>
+
+    <footer>
+        <p>Contact: +94 772 552 545 | Address: 123, Main Street, Colombo</p>
+        <p>&copy; Zephyr’s Zenith. All rights reserved.</p>
+    </footer>
+	
+	<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        let links = document.querySelectorAll("nav ul li a");
+        let currentUrl = window.location.href;
+        
+        links.forEach(link => {
+            if (link.href === currentUrl) {
+                link.classList.add("active");
+            }
+        });
+    });
+    </script>
+</body>
+</html>

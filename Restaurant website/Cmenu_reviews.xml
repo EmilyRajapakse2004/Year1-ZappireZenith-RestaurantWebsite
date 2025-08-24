@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu>
+    <item>
+        <name>Spring Rolls</name>
+        <ingredients>Fresh vegetables, spring roll wrappers, oil</ingredients>
+        <description>Crispy rolls filled with fresh vegetables.</description>
+        <price>300</price>
+        <reviews>
+            <review>Delicious and crispy!</review>
+            <review>Perfect starter for any meal.</review>
+        </reviews>
+        <rating>4.5</rating>
+    </item>
+    <item>
+        <name>Dumplings</name>
+        <ingredients>Ground pork, shrimp, dumpling wrappers, soy sauce</ingredients>
+        <description>Steamed or fried dumplings with dipping sauce.</description>
+        <price>800</price>
+        <reviews>
+            <review>Great flavor, both fried and steamed options are good!</review>
+            <review>Perfectly seasoned and juicy.</review>
+        </reviews>
+        <rating>4.8</rating>
+    </item>
+    <item>
+        <name>Crab Rangoon</name>
+        <ingredients>Crab, cream cheese, wonton wrappers, oil</ingredients>
+        <description>Crispy wontons filled with cream cheese and crab.</description>
+        <price>900</price>
+        <reviews>
+            <review>Amazing combination of flavors!</review>
+            <review>Crispy on the outside, creamy on the inside.</review>
+        </reviews>
+        <rating>5.0</rating>
+    </item>
+    <item>
+        <name>Kung Pao Chicken</name>
+        <ingredients>Chicken, peanuts, chili peppers, soy sauce, ginger, garlic</ingredients>
+        <description>Spicy stir-fried chicken with peanuts.</description>
+        <price>1500</price>
+        <reviews>
+            <review>Spicy and full of flavor!</review>
+            <review>The peanuts add a great crunch.</review>
+        </reviews>
+        <rating>4.7</rating>
+    </item>
+    <item>
+        <name>SweetSourPork</name>
+        <ingredients>Pork, vinegar, sugar, bell peppers, onions, pineapple</ingredients>
+        <description>Crispy pork in tangy sweet-and-sour sauce.</description>
+        <price>1200</price>
+        <reviews>
+            <review>The sweetness balances the tanginess perfectly.</review>
+            <review>Very tender pork, loved the sauce.</review>
+        </reviews>
+        <rating>4.6</rating>
+    </item>
+    <item>
+        <name>Beef Chow Mein</name>
+        <ingredients>Beef, noodles, soy sauce, cabbage, carrots, onions</ingredients>
+        <description>Stir-fried noodles with beef and vegetables.</description>
+        <price>1100</price>
+        <reviews>
+            <review>Perfectly cooked beef and noodles!</review>
+            <review>Very satisfying and flavorful.</review>
+        </reviews>
+        <rating>4.4</rating>
+    </item>
+    <item>
+        <name>Mango Pudding</name>
+        <ingredients>Mango, coconut milk, sugar, gelatin</ingredients>
+        <description>Creamy mango pudding topped with fruit.</description>
+        <price>500</price>
+        <reviews>
+            <review>Refreshing and sweet!</review>
+            <review>Perfect dessert to end a meal.</review>
+        </reviews>
+        <rating>4.9</rating>
+    </item>
+    <item>
+        <name>Sesame Balls</name>
+        <ingredients>Glutinous rice flour, sesame seeds, red bean paste</ingredients>
+        <description>Glutinous rice balls with sweet red bean filling.</description>
+        <price>400</price>
+        <reviews>
+            <review>Perfectly crispy and chewy!</review>
+            <review>A delicious combination of textures.</review>
+        </reviews>
+        <rating>4.8</rating>
+    </item>
+    <item>
+        <name>Fried Ice Cream</name>
+        <ingredients>Vanilla ice cream, cornflakes, oil, honey</ingredients>
+        <description>Crispy outside, cold and creamy inside.</description>
+        <price>500</price>
+        <reviews>
+            <review>So unique and fun!</review>
+            <review>The crispy shell with cold ice cream is amazing.</review>
+        </reviews>
+        <rating>4.7</rating>
+    </item>
+</menu>

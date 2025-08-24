@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu>
+    <item>
+        <name>French Onion Soup</name>
+        <ingredients>Beef broth, caramelized onions, melted cheese, croutons</ingredients>
+        <description>A rich and flavorful beef broth soup with caramelized onions, topped with melted cheese and served with croutons.</description>
+        <price>1500</price>
+        <rating>4.5</rating>
+        <reviews>
+            <review>Delicious and savory, perfect for a cold evening!</review>
+            <review>The melted cheese on top is just heavenly.</review>
+        </reviews>
+    </item>
+    
+    <item>
+        <name>Escargots</name>
+        <ingredients>Snails, garlic butter, parsley, lemon</ingredients>
+        <description>Classic French escargots cooked in garlic butter with a touch of parsley and lemon.</description>
+        <price>1000</price>
+        <rating>4.7</rating>
+        <reviews>
+            <review>Absolutely love the garlic butter! A must-try dish.</review>
+            <review>The snails were perfectly cooked and so tender.</review>
+        </reviews>
+    </item>
+
+    <item>
+        <name>Cheese Platter</name>
+        <ingredients>Brie, Camembert, Roquefort, Gouda, fruits, crackers</ingredients>
+        <description>A delightful selection of fine French cheeses, served with fruits and crackers.</description>
+        <price>1100</price>
+        <rating>4.8</rating>
+        <reviews>
+            <review>Perfect for cheese lovers! The selection was superb.</review>
+            <review>The crackers paired wonderfully with the cheeses.</review>
+        </reviews>
+    </item>
+
+    <item>
+        <name>Coq au Vin</name>
+        <ingredients>Chicken, red wine, mushrooms, bacon, onions, garlic</ingredients>
+        <description>Chicken braised in red wine with mushrooms, bacon, onions, and garlic for a rich, savory flavor.</description>
+        <price>1200</price>
+        <rating>4.6</rating>
+        <reviews>
+            <review>The chicken was so tender and the wine sauce was flavorful.</review>
+            <review>This dish had the perfect balance of savory and earthy flavors.</review>
+        </reviews>
+    </item>
+
+    <item>
+        <name>Bouillabaisse</name>
+        <ingredients>Assorted fish, shellfish, tomatoes, garlic, saffron, herbs</ingredients>
+        <description>A traditional French seafood stew made with a variety of fish and shellfish, flavored with saffron and garlic.</description>
+        <price>1400</price>
+        <rating>4.3</rating>
+        <reviews>
+            <review>Fantastic seafood flavors, but a bit too oily for my liking.</review>
+            <review>The saffron added a beautiful depth of flavor to the broth.</review>
+        </reviews>
+    </item>
+
+    <item>
+        <name>Steak Frites</name>
+        <ingredients>Beef steak, French fries, butter, herbs</ingredients>
+        <description>Juicy steak served with crispy French fries, seasoned with herbs and butter.</description>
+        <price>1300</price>
+        <rating>4.9</rating>
+        <reviews>
+            <review>One of the best steaks I’ve had! The fries were crispy and delicious.</review>
+            <review>The steak was cooked to perfection, just the right amount of tenderness.</review>
+        </reviews>
+    </item>
+
+    <item>
+        <name>Crème Brûlée</name>
+        <ingredients>Egg yolks, vanilla, sugar, cream</ingredients>
+        <description>A rich vanilla custard topped with a crispy caramelized sugar crust.</description>
+        <price>550</price>
+        <rating>4.7</rating>
+        <reviews>
+            <review>Rich, smooth, and the caramelized top is divine.</review>
+            <review>Perfect end to a meal, though a bit too sweet for me.</review>
+        </reviews>
+    </item>
+
+    <item>
+        <name>Tarte Tatin</name>
+        <ingredients>Apples, butter, sugar, puff pastry</ingredients>
+        <description>Classic French caramelized upside-down apple tart, served with a buttery puff pastry crust.</description>
+        <price>700</price>
+        <rating>4.4</rating>
+        <reviews>
+            <review>The caramelized apples were so sweet and delicious.</review>
+            <review>I loved the contrast between the crispy crust and the soft apples.</review>
+        </reviews>
+    </item>
+
+    <item>
+        <name>Macarons</name>
+        <ingredients>Almond flour, egg whites, sugar, buttercream filling</ingredients>
+        <description>Delicate meringue-based cookies with a variety of flavored buttercream fillings.</description>
+        <price>800</price>
+        <rating>4.8</rating>
+        <reviews>
+            <review>Light, airy, and the flavors were amazing!</review>
+            <review>The best macarons I’ve ever had, so fresh and flavorful.</review>
+        </reviews>
+    </item>
+</menu>

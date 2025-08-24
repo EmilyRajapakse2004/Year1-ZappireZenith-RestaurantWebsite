@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Zephyr’s Zenith</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rochester&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="favicon.png">
+	<style>
+	    h1 {
+            font-family: 'Rochester', cursive;
+            font-size: 60px;
+            color: #ffffff;
+            text-align: center;
+            text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+            letter-spacing: 2px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+            text-align: center;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 5%;
+			height:150px;
+        }
+
+		nav {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+		
+		nav ul li a:hover {
+			text-decoration: underline;
+		}
+
+		nav ul li a.active {
+			text-decoration: underline;
+			font-weight: bold;
+		}
+	
+	    .search-bar {
+            display: flex;
+            align-items: center;
+            background: white;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .search-bar input {
+            border: none;
+            padding: 5px 10px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .search-bar button {
+            background: #3C403D;
+            color: white;
+            border: none;
+            padding: 6px 10px;
+            cursor: pointer;
+        }
+		
+		.search-icon {
+			width: 24px; 
+			height: auto;
+			margin-right:8px;
+			vertical-align: middle; 
+		}
+
+        .cart {
+            margin-left: 20px;
+        }
+
+        .cart a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+			list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+			display: inline;
+        }
+
+        .cart a:hover {
+            color: #ffffff;
+        }
+		
+		.cart-icon {
+			width: 24px; 
+			height: auto;
+			margin-right: 8px;
+			vertical-align: middle; 
+		}
+		
+		.contact-intro {
+		background: url('restaurant.png') center/cover no-repeat;
+		height: 300px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		text-align: center;
+		color: white;
+		position: relative;
+		}
+
+		.contact-intro .overlay {
+			background: rgba(0, 0, 0, 0.5);
+			padding: 20px;
+			border-radius: 5px;
+		}
+
+		.contact-intro h2 {
+			font-size: 36px;
+			font-family: 'Rochester', cursive;
+			margin: 0;
+		}
+
+		.contact-container {
+			display: flex;
+			justify-content: space-between;
+			flex-wrap: wrap;
+			padding: 50px;
+			max-width: 1000px;
+			margin: auto;
+			gap: 20px;
+		}
+
+		.contact-info {
+			flex: 1;
+			min-width: 300px;
+		}
+
+		.contact-info h2 {
+			color: #3C403D;
+			font-size: 28px;
+		}
+
+		.contact-info p {
+			font-size: 18px;
+			margin: 10px 0;
+		}
+
+		/* Contact Form */
+		.contact-form {
+			flex: 1;
+			min-width: 300px;
+		}
+
+		.contact-form h2 {
+			color: #3C403D;
+			font-size: 28px;
+		}
+
+		.contact-form form {
+			display: flex;
+			flex-direction: column;
+		}
+
+		.contact-form label {
+			margin-top: 10px;
+			font-size: 16px;
+			font-weight: bold;
+		}
+
+		.contact-form input,
+		.contact-form textarea {
+			width: 100%;
+			padding: 10px;
+			margin-top: 5px;
+			border: 1px solid #ccc;
+			border-radius: 5px;
+			font-size: 16px;
+		}
+
+		.contact-form button {
+			margin-top: 15px;
+			padding: 10px;
+			background-color:#3C403D;
+			color: white;
+			border: none;
+			font-size: 18px;
+			cursor: pointer;
+			border-radius: 5px;
+		}
+
+		.contact-form button:hover {
+			background-color: #6b3f3b;
+		}
+
+		.map-container {
+			text-align: center;
+			padding: 40px 0;
+			background-color: #eae2d6;
+		}
+
+		.map-container h2 {
+			color: #3C403D;
+			font-size: 28px;
+			margin-bottom: 20px;
+		}
+
+		.map iframe {
+			width: 90%;
+			max-width: 800px;
+			height: 300px;
+			border-radius: 10px;
+		}
+		
+		button {
+		background-color: #3C403D;
+		color: white;
+		padding: 10px 20px;
+		border: none;
+		cursor: pointer;
+		font-size: 16px;
+		}
+
+		button:hover {
+			background-color: #000000;
+		}
+		
+		footer {
+		background: #333;
+		color: white;
+		padding: 10px;
+		text-align: center;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		}
+	</style>
+</head>
+<body>
+    <header>
+        <h1>Zephyr’s Zenith</h1>
+        <nav>
+            <ul>
+                <li><a href="Home1.html">Home</a></li>
+                <li><a href="menu1.html">Menu</a></li>
+                <li><a href="order1.html">Order</a></li>
+                <li><a href="about1.html">About</a></li>
+                <li><a href="contact1.html">Contact</a></li>
+            </ul>
+			
+			<form class="search-bar">
+                <input type="text" placeholder="Search..." name="search" aria-label="Search">
+                <button type="submit" aria-label="Search button"><a><img src="search.png" alt="search" class="search-icon"></a></button>
+            </form>
+            <div class="cart">
+                <a href="cart1.html">
+                <img src="cart.png" alt="cart" class="cart-icon"></a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="contact-intro">
+        <div class="overlay">
+            <h2>Contact Us</h2>
+            <p>We’d love to hear from you! Get in touch today.</p>
+        </div>
+    </section>
+
+    <section class="contact-container">
+        <div class="contact-info">
+            <h2>Visit Us</h2>
+            <p><strong>📍 Address:</strong> 123, Main Street, Colombo</p>
+            <p><strong>📞 Phone:</strong> +94 772 552 545</p>
+            <p><strong>📧 Email:</strong> contact@zephyrszenith.com</p>
+            <p><strong>🕒 Opening Hours:</strong> Mon-Sun: 10 AM - 10 PM</p>
+        </div>
+
+        <div class="contact-form">
+            <h2>Send Us a Message</h2>
+            <form action="#" method="POST">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="map-container">
+        <h2>Find Us on the Map</h2>
+        <div class="map">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126743.63215409558!2d79.77380269715204!3d6.921831560816243!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae253d10f7a7003%3A0x320b2e4d32d3838d!2sColombo!5e0!3m2!1sen!2slk!4v1739599171893!5m2!1sen!2slk" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" 
+                width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; Zephyr’s Zenith. All rights reserved.</p>
+    </footer>
+	
+	<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        let links = document.querySelectorAll("nav ul li a");
+        let currentUrl = window.location.href;
+        
+        links.forEach(link => {
+            if (link.href === currentUrl) {
+                link.classList.add("active");
+            }
+        });
+    });
+
+    document.addEventListener("DOMContentLoaded", function () {
+    fetch("Cmenu_reviews.xml")
+        .then(response => response.text())
+        .then(xmlString => {
+            let parser = new DOMParser();
+            let xmlDoc = parser.parseFromString(xmlString, "text/xml");
+
+            let items = xmlDoc.getElementsByTagName("item");
+
+            for (let item of items) {
+                let itemName = item.getElementsByTagName("name")[0].textContent;
+                let ingredients = item.getElementsByTagName("ingredients")[0].textContent;
+                let description = item.getElementsByTagName("description")[0].textContent;
+                let price = item.getElementsByTagName("price")[0].textContent;
+                let rating = item.getElementsByTagName("rating")[0].textContent; // Get rating
+
+                let reviews = item.getElementsByTagName("reviews")[0].getElementsByTagName("review");
+                let reviewsHTML = "<strong>Reviews:</strong><br>";
+                
+                for (let review of reviews) {
+                    reviewsHTML += `- ${review.textContent} <br>`;
+                }
+
+                let menuCards = document.querySelectorAll(".menu-card");
+                menuCards.forEach(card => {
+                    if (card.getAttribute("data-name") === itemName) {
+                        let details = document.createElement("div");
+                        details.innerHTML = `
+                            <p><strong>Ingredients:</strong> ${ingredients}</p>
+                            <p><strong>Description:</strong> ${description}</p>
+                            <p><strong>Price:</strong> Rs. ${price}</p>
+                            <p><strong>Rating:</strong> ⭐ ${rating}/5</p> <!-- Added rating -->
+                            <p>${reviewsHTML}</p>
+                        `;
+                        details.style.fontSize = "12px";
+                        details.style.color = "#555";
+                        card.appendChild(details);
+                    }
+                });
+            }
+        })
+        .catch(error => console.log("Error loading XML:", error));
+});
+
+    </script>
+</body>
+</html>
